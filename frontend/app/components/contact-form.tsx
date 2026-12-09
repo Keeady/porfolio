@@ -58,7 +58,7 @@ export function ContactForm({ initialType }: ContactFormProps) {
       form.reset();
       setStatus("success");
     } catch (error) {
-      console.log(error)
+      console.error(error)
       setStatus("error");
     } finally {
       setSubmitting(false);
